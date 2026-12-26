@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code or the paper in your work, please cite it."
+title: "Time-of-Arrival Detection Uncertainty"
+type: software
+authors:
+  - family-names: Ohm
+    given-names: David
+date-released: 2026-12-26
+license: MIT
+repository-code: "https://github.com/ohmdsp/toa-uncertainty"
